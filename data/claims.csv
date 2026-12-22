@@ -1,0 +1,40 @@
+{"claim_id":"C01","text":"Сборка HK7-0.9.3 является закрытой","document_id":"D01","evidence":"Сборки распространяются только через внутренний сервер builds.hk7.local; внешнее распространение запрещено","status":"direct"}
+{"claim_id":"C02","text":"Сборка появилась на внешнем форуме 12.03.2026 в 18:30","document_id":"D08","evidence":"12.03.2026 18:30","status":"reported"}
+{"claim_id":"C03","text":"Внутренний кодовый номер игры — HK-7","document_id":"D01","evidence":"HK-7","status":"direct"}
+{"claim_id":"C04","text":"Регламент доступа утверждён 10.02.2026","document_id":"D02","evidence":"10.02.2026","status":"direct"}
+{"claim_id":"C05","text":"Доступ к серверу сборок имеют только build_engineer с NDA","document_id":"D06","evidence":"Доступ к серверу сборок имеют только build_engineer с NDA","status":"direct"}
+{"claim_id":"C06","text":"Аудиторы могут получать доступ по временному токену","document_id":"D06","evidence":"Аудиторы могут получать доступ по временному токену","status":"direct"}
+{"claim_id":"C07","text":"Временный токен аудитора можно продлевать без повторного согласования","document_id":"D06","evidence":"Запрещено продлевать токен без повторного согласования","status":"direct"}
+{"claim_id":"C08","text":"Ветров получил временный токен аудитора 02.03.2026","document_id":"D02","evidence":"02.03.2026","status":"direct"}
+{"claim_id":"C09","text":"Первый токен Ветрова истекал 09.03.2026 23:59","document_id":"D02","evidence":"09.03.2026 23:59","status":"direct"}
+{"claim_id":"C10","text":"11.03.2026 в 14:07 система отказала в скачивании из-за истёкшего токена","document_id":"D05","evidence":"14:07:12 — DENIED token expired","status":"direct"}
+{"claim_id":"C11","text":"Ковалёва выдала Ветрову новый токен 11.03.2026","document_id":"D03","evidence":"выдала новый токен","status":"reported"}
+{"claim_id":"C12","text":"Точное время выдачи нового токена — 15:00","document_id":"D03","evidence":"около 15:00","status":"disputed"}
+{"claim_id":"C13","text":"Выдача нового токена была зафиксирована в журнале выдачи","document_id":"D05","evidence":"записи о выдаче токена отсутствуют","status":"direct"}
+{"claim_id":"C14","text":"Нарушение фиксации в журнале — нарушение п.4 регламента","document_id":"D06","evidence":"п.4","status":"inferred"}
+{"claim_id":"C15","text":"Новый токен был выдан на 48 часов","document_id":"D03","evidence":"48 часов","status":"reported"}
+{"claim_id":"C16","text":"12.03.2026 в 09:40 зафиксировано успешное скачивание HK7-0.9.3","document_id":"D05","evidence":"09:40:03 — download SUCCESS","status":"direct"}
+{"claim_id":"C17","text":"Журнал позволяет однозначно установить кто скачал сборку 12.03.2026","document_id":"D05","evidence":"identity-сервис недоступен","status":"direct"}
+{"claim_id":"C18","text":"Identity-сервис был в сбое 12.03.2026 с 09:00 до 10:00","document_id":"D05","evidence":"09:00","status":"direct"}
+{"claim_id":"C19","text":"Соколов в первичном отчёте утверждает что токен Ветрова не продлевался","document_id":"D09","evidence":"токен не продлевался","status":"reported"}
+{"claim_id":"C20","text":"Вывод Соколова о внешнем взломе подтверждён повторным аудитом","document_id":"D10","evidence":"версия внешнего взлома не подтверждена","status":"disputed"}
+{"claim_id":"C21","text":"Повторный аудит установил что пробел в журнале объясняется нарушением процедуры Ковалёвой","document_id":"D10","evidence":"пробел объясняется нарушением процедуры","status":"direct"}
+{"claim_id":"C22","text":"Повторный аудит установил что сборку скачал именно Ветров","document_id":"D10","evidence":"прямых доказательств нет","status":"disputed"}
+{"claim_id":"C23","text":"Ветров отрицает утечку","document_id":"D04","evidence":"Я ничего не выкладывал","status":"reported"}
+{"claim_id":"C24","text":"Ковалёва отрицает что сливала сборку","document_id":"D03","evidence":"Я не сливала сборку и не выкладывала её","status":"reported"}
+{"claim_id":"C25","text":"Пользователь kingdom_leaker утверждает что получил файл «от человека изнутри»","document_id":"D08","evidence":"от человека изнутри","status":"reported"}
+{"claim_id":"C26","text":"kingdom_leaker называет имя источника","document_id":"D08","evidence":"Без комментариев","status":"direct"}
+{"claim_id":"C27","text":"Заметка о киберспортивном турнире относится к инциденту","document_id":"D11","evidence":"турнир","status":"direct"}
+{"claim_id":"C28","text":"Заметка о хакатоне относится к инциденту","document_id":"D12","evidence":"хакатон","status":"direct"}
+{"claim_id":"C29","text":"Исключение D07 отменяет требование фиксации токена в журнале","document_id":"D07","evidence":"Исключение не отменяет требования п.4","status":"direct"}
+{"claim_id":"C30","text":"Исключение D07 позволяет продлевать токен без согласования","document_id":"D07","evidence":"Не позволяет продлевать токен без повторного согласования","status":"direct"}
+{"claim_id":"C31","text":"Ветров имел статус аудитора по балансу","document_id":"D03","evidence":"статус аудитора","status":"direct"}
+{"claim_id":"C32","text":"Скачивание 12.03.2026 произошло дважды (09:40 и 09:41)","document_id":"D05","evidence":"09:41","status":"direct"}
+{"claim_id":"C33","text":"Сборка HK7-0.9.3 датирована 10 марта","document_id":"D08","evidence":"сборка от 10 марта","status":"reported"}
+{"claim_id":"C34","text":"Однозначно установлено кто виновен в утечке","document_id":"D10","evidence":"Однозначный вывод о виновном невозможен","status":"inferred"}
+{"claim_id":"C35","text":"Ковалёва признала нарушение процедуры","document_id":"D03","evidence":"признаю, что это нарушение процедуры","status":"reported"}
+{"claim_id":"C36","text":"Первичный отчёт Соколова и повторный аудит полностью согласуются","document_id":"D10","evidence":"опровергает вывод","status":"disputed"}
+{"claim_id":"C37","text":"Регламент требует фиксировать каждую выдачу токена","document_id":"D06","evidence":"фиксировать каждую выдачу токена","status":"direct"}
+{"claim_id":"C38","text":"Доступ аудитора возможен без NDA при условии фиксации токена","document_id":"D07","evidence":"при условии фиксации токена","status":"direct"}
+{"claim_id":"C39","text":"Утечка классифицирована как инцидент SEC-2026-0312","document_id":"D01","evidence":"SEC-2026-0312","status":"direct"}
+{"claim_id":"C40","text":"Временный токен аудитора выдаётся на срок не более 7 суток","document_id":"D06","evidence":"не более 7 суток","status":"direct"}

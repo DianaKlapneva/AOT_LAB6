@@ -1,0 +1,7 @@
+streamlit
+rank-bm25
+pydantic
+pandas
+pytest
+openai
+python-dotenv
