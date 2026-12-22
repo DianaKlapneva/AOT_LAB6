@@ -4,7 +4,7 @@ import time
 from openai import OpenAI
 
 
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = "DOES NOT WORK ANYMORE"
 
 def _client():
     return OpenAI(
